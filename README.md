@@ -51,7 +51,7 @@ No external Python libraries are required.
 ```text
 AI-Assignment/
 │
-├── main.py
+├── AI_assignment 
 ├── input.txt
 ├── output.txt
 ├── README.md
@@ -73,13 +73,13 @@ Open the project folder in VS Code or a terminal.
 ### Step 2: Execute the program
 
 ```bash
-python3 main.py input.txt output.txt
+python3 AI_assignment input.txt output.txt
 ```
 
 On Windows, you can also use:
 
 ```bash
-python main.py input.txt output.txt
+python AI_assignment input.txt output.txt
 ```
 
 ### Step 3: Check the output
