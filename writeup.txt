@@ -1,0 +1,48 @@
+Even though I have taken help from the following students and LLMs in terms of discussing ideas and coding practices, all my code is written by me.
+Student Name: T Vikash, Roll Number: [125AD0033]. LLM: ChatGPT.
+
+## Approach
+
+I implemented the helicopter food-delivery optimization problem using a combination of Greedy Search and Local Search.
+
+### 1. Initial Solution – Greedy Algorithm
+
+First, the program generates an initial delivery plan using a Greedy approach. It considers the available helicopter capacity, village demands, delivery values and travel distances.
+
+It selects profitable villages and creates multi-stop delivery trips while respecting the helicopter constraints.
+
+### 2. Local Search – Simulated Annealing
+
+After generating the initial solution, Simulated Annealing is used to improve the delivery plan.
+
+The algorithm explores different possible solutions using the following operations:
+
+- Adding a new trip.
+- Removing an existing trip.
+- Merging two trips.
+- Reordering villages in a delivery route.
+- Reassigning a trip to another helicopter.
+
+Each candidate solution is evaluated, and valid solutions are considered based on their objective score.
+
+### 3. Objective Evaluation
+
+The program calculates the total delivery value and subtracts the transportation cost.
+
+The objective function is:
+
+Total Objective Score = Total Delivery Value − Total Transportation Cost.
+
+### 4. Constraint Validation
+
+The program validates the delivery plan by checking helicopter weight capacity, individual trip distance, maximum total helicopter distance, packet quantities and village demand limits.
+
+Only valid solutions are considered for the best solution.
+
+### 5. Time Management
+
+The Simulated Annealing algorithm operates within the time limit provided in the input file. It also saves improved solutions to the output file during execution.
+
+## Conclusion
+
+This implementation uses Greedy Search to generate an initial solution and Simulated Annealing to improve it. The combination helps explore different delivery arrangements and find a valid solution with a better objective score.
